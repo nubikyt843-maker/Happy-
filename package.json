@@ -1,0 +1,12 @@
+{
+  "name": "venombs-proxy",
+  "version": "1.0.0",
+  "description": "Venombs Browser Proxy Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
